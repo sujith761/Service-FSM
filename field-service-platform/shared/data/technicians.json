@@ -1,0 +1,7 @@
+[
+  { "id": "tech-1", "name": "Vikram Singh", "email": "vikram@example.com", "phone": "9111111111", "password": "tech123", "specializations": ["cat-1", "cat-5"], "rating": 4.8, "jobsCompleted": 142, "isAvailable": true, "avatar": "", "location": { "lat": 12.9716, "lng": 77.5946 } },
+  { "id": "tech-2", "name": "Arjun Reddy", "email": "arjun@example.com", "phone": "9222222222", "password": "tech123", "specializations": ["cat-2", "cat-3"], "rating": 4.5, "jobsCompleted": 98, "isAvailable": true, "avatar": "", "location": { "lat": 12.9352, "lng": 77.6245 } },
+  { "id": "tech-3", "name": "Suresh Kumar", "email": "suresh@example.com", "phone": "9333333333", "password": "tech123", "specializations": ["cat-4", "cat-6"], "rating": 4.9, "jobsCompleted": 210, "isAvailable": true, "avatar": "", "location": { "lat": 12.9698, "lng": 77.7500 } },
+  { "id": "tech-4", "name": "Deepak Nair", "email": "deepak@example.com", "phone": "9444444444", "password": "tech123", "specializations": ["cat-1", "cat-3", "cat-7"], "rating": 4.3, "jobsCompleted": 67, "isAvailable": false, "avatar": "", "location": { "lat": 13.0827, "lng": 80.2707 } },
+  { "id": "tech-5", "name": "Rajan Menon", "email": "rajan@example.com", "phone": "9555555555", "password": "tech123", "specializations": ["cat-2", "cat-5", "cat-7"], "rating": 4.7, "jobsCompleted": 156, "isAvailable": true, "avatar": "", "location": { "lat": 12.2958, "lng": 76.6394 } }
+]

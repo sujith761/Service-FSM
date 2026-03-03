@@ -1,0 +1,4 @@
+import{j as s,o as n,s as i}from"./index-CHob6OPv.js";function x({status:e,size:l="md",pulse:a=!0}){const t=i[e]||{bg:"bg-gray-100",text:"text-gray-600",dot:"bg-gray-400"},o={sm:"text-xs px-2 py-0.5",md:"text-xs px-3 py-1",lg:"text-sm px-4 py-1.5"};return s.jsxs(n.span,{initial:{scale:.8,opacity:0},animate:{scale:1,opacity:1},className:`
+        inline-flex items-center gap-1.5 rounded-full font-medium
+        ${t.bg} ${t.text} ${o[l]}
+      `,children:[s.jsxs("span",{className:"relative flex h-2 w-2",children:[a&&(e==="InProgress"||e==="Allocated")&&s.jsx("span",{className:`animate-ping absolute inline-flex h-full w-full rounded-full ${t.dot} opacity-75`}),s.jsx("span",{className:`relative inline-flex rounded-full h-2 w-2 ${t.dot}`})]}),e==="QuoteSubmitted"?"Quote Sent":e==="QuoteAccepted"?"Quote OK":e]})}export{x as S};

@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --brand-primary: 99 102 241;
+    --brand-secondary: 14 165 233;
+    --brand-accent: 244 63 94;
+    --bg-main: 248 250 252;
+    --text-main: 15 23 42;
+  }
+
+  .dark {
+    --brand-primary: 129 140 248;
+    --brand-secondary: 56 189 248;
+    --brand-accent: 251 113 133;
+    --bg-main: 2 6 23;
+    --text-main: 241 245 249;
+  }
+
+  body {
+    @apply bg-[rgb(var(--bg-main))] text-[rgb(var(--text-main))] antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply relative overflow-hidden backdrop-blur-2xl border transition-all duration-500;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.7) 0%, rgba(255, 255, 255, 0.3) 100%);
+    border-color: rgba(255, 255, 255, 0.4);
+    box-shadow: 0 4px 24px -1px rgba(0, 0, 0, 0.05), 0 0 1px 0 rgba(255, 255, 255, 0.5) inset;
+  }
+
+  .dark .glass-panel {
+    background: linear-gradient(135deg, rgba(15, 23, 42, 0.6) 0%, rgba(15, 23, 42, 0.3) 100%);
+    border-color: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.5), 0 0 1px 0 rgba(255, 255, 255, 0.1) inset;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-indigo-500 via-cyan-500 to-rose-500 bg-clip-text text-transparent animate-gradient;
+  }
+
+  .btn-premium,
+  .btn-primary {
+    @apply relative flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl font-bold text-white overflow-hidden transition-all duration-300 active:scale-95;
+    background: linear-gradient(135deg, #6366f1 0%, #0ea5e9 100%);
+  }
+
+  .btn-secondary {
+    @apply px-6 py-2.5 rounded-xl font-bold border border-slate-200 dark:border-slate-800 bg-white/30 dark:bg-slate-900/30 backdrop-blur-md hover:bg-slate-100 dark:hover:bg-slate-800 transition-all duration-300;
+  }
+
+  /* Neo-Glass Inputs — Neat & Premium */
+  .glass-input {
+    @apply w-full px-5 py-3 rounded-xl transition-all duration-300 bg-white/5 dark:bg-white/5 backdrop-blur-xl border border-white/10 dark:border-white/10 text-slate-900 dark:text-white placeholder-slate-500 focus:outline-none focus:bg-white/10 dark:focus:bg-white/10 focus:border-indigo-500/50 focus:ring-4 focus:ring-indigo-500/10;
+    box-shadow:
+      0 4px 15px -3px rgba(0, 0, 0, 0.1),
+      inset 0 0 20px 0 rgba(255, 255, 255, 0.02);
+  }
+
+  .premium-field-wrapper {
+    @apply relative flex flex-col gap-1.5;
+  }
+
+  .premium-label {
+    @apply text-[10px] font-bold uppercase tracking-widest text-indigo-500/70 ml-1.5 group-focus-within:text-indigo-400 transition-colors duration-300;
+  }
+}
+
+@keyframes gradient-flow {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-gradient {
+  background-size: 200% auto;
+  animation: gradient-flow 5s ease infinite;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-200 dark:bg-slate-800 rounded-full bg-clip-content border-2 border-transparent;
+}

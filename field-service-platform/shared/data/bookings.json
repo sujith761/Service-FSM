@@ -1,0 +1,5 @@
+[
+  { "id": "bk-1", "clientId": "usr-1", "technicianId": "tech-1", "serviceId": "svc-2", "status": "Completed", "scheduledAt": "2026-02-25T10:00:00", "address": "12 MG Road, Bangalore", "isInspection": false, "inspectionQuote": null, "quoteAccepted": false, "startOtp": "482910", "endOtp": "193847", "createdAt": "2026-02-24T14:30:00", "paymentStatus": "Paid", "amount": 350 },
+  { "id": "bk-2", "clientId": "usr-2", "technicianId": "tech-2", "serviceId": "svc-7", "status": "InProgress", "scheduledAt": "2026-03-03T09:00:00", "address": "45 Park Street, Mumbai", "isInspection": true, "inspectionQuote": 14000, "quoteAccepted": true, "startOtp": "673912", "endOtp": "841256", "createdAt": "2026-03-01T11:00:00", "paymentStatus": "Pending", "amount": 14000 },
+  { "id": "bk-3", "clientId": "usr-1", "technicianId": "tech-3", "serviceId": "svc-14", "status": "Allocated", "scheduledAt": "2026-03-05T08:00:00", "address": "12 MG Road, Bangalore", "isInspection": false, "inspectionQuote": null, "quoteAccepted": false, "startOtp": "551234", "endOtp": "998877", "createdAt": "2026-03-02T16:00:00", "paymentStatus": "Pending", "amount": 2500 }
+]

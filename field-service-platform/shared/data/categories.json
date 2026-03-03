@@ -1,0 +1,10 @@
+[
+  { "id": "cat-1", "name": "Electrical", "icon": "Zap", "isActive": true },
+  { "id": "cat-2", "name": "Plumbing", "icon": "Droplets", "isActive": true },
+  { "id": "cat-3", "name": "HVAC", "icon": "Wind", "isActive": true },
+  { "id": "cat-4", "name": "Cleaning", "icon": "Sparkles", "isActive": true },
+  { "id": "cat-5", "name": "Appliance Repair", "icon": "Wrench", "isActive": true },
+  { "id": "cat-6", "name": "Painting", "icon": "Paintbrush", "isActive": true },
+  { "id": "cat-7", "name": "Pest Control", "icon": "Bug", "isActive": true },
+  { "id": "cat-8", "name": "Carpentry", "icon": "Hammer", "isActive": false }
+]
